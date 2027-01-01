@@ -426,15 +426,7 @@ export default function Portfolio() {
             <button onClick={() => scrollTo("contact")}>CONTACT</button>
           </div>
 
-          <div className="navActions">
-            <a
-              href="/deepnema(Resume).pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="resumeButton">
-              RESUME <span>↗</span>
-            </a>
-
+ 
             <button
               className="motionButton"
               onClick={() => setMotion((value) => !value)}
