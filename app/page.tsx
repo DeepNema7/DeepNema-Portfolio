@@ -480,13 +480,6 @@ export default function Portfolio() {
               </div>
 
               <div className="heroActions">
-                <a
-                href="/deepnema(Resume).pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="resumeHeroButton">
-                VIEW RESUME <span>↗</span>
-                </a>
                 <button className="scrollCue" onClick={() => scrollTo("work")}>
                   <span>EXPLORE WORK</span>
                   <b>↓</b>
